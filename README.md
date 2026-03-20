@@ -256,6 +256,5 @@ ecommerce-sales-analysis/
 
 <p align="center">
   Desenvolvido por <strong>Ruan</strong> &nbsp;·&nbsp;
-  <a href="#">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="#">Portfólio</a>
+  <a href="www.linkedin.com/in/ruan-santos-780442218">LinkedIn</a> &nbsp;·&nbsp;
 </p>
